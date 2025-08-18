@@ -1,0 +1,647 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		8EDE344E2E53A8E700C53CBA /* FirebaseAI in Frameworks */ = {isa = PBXBuildFile; productRef = 8EDE344D2E53A8E700C53CBA /* FirebaseAI */; };
+		8EDE34502E53A8E700C53CBA /* FirebaseAnalytics in Frameworks */ = {isa = PBXBuildFile; productRef = 8EDE344F2E53A8E700C53CBA /* FirebaseAnalytics */; };
+		8EDE34522E53A8E700C53CBA /* FirebaseAnalyticsIdentitySupport in Frameworks */ = {isa = PBXBuildFile; productRef = 8EDE34512E53A8E700C53CBA /* FirebaseAnalyticsIdentitySupport */; };
+		8EDE34542E53A8E700C53CBA /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 8EDE34532E53A8E700C53CBA /* FirebaseAuth */; };
+		8EDE34562E53A8E700C53CBA /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 8EDE34552E53A8E700C53CBA /* FirebaseFirestore */; };
+		8EDE34582E53A8E700C53CBA /* FirebaseInAppMessaging-Beta in Frameworks */ = {isa = PBXBuildFile; productRef = 8EDE34572E53A8E700C53CBA /* FirebaseInAppMessaging-Beta */; };
+		8EDE345A2E53A8E700C53CBA /* FirebaseMessaging in Frameworks */ = {isa = PBXBuildFile; productRef = 8EDE34592E53A8E700C53CBA /* FirebaseMessaging */; };
+		8EDE345C2E53A8E700C53CBA /* FirebaseStorage in Frameworks */ = {isa = PBXBuildFile; productRef = 8EDE345B2E53A8E700C53CBA /* FirebaseStorage */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		8EDE340A2E52B93100C53CBA /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8EDE33F42E52B92E00C53CBA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8EDE33FB2E52B92E00C53CBA;
+			remoteInfo = BeWheel2;
+		};
+		8EDE34142E52B93100C53CBA /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8EDE33F42E52B92E00C53CBA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8EDE33FB2E52B92E00C53CBA;
+			remoteInfo = BeWheel2;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		8EDE33FC2E52B92E00C53CBA /* BeWheel2.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BeWheel2.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8EDE34092E52B93100C53CBA /* BeWheel2Tests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BeWheel2Tests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		8EDE34132E52B93100C53CBA /* BeWheel2UITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BeWheel2UITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		8EDE33FE2E52B92E00C53CBA /* BeWheel2 */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = BeWheel2;
+			sourceTree = "<group>";
+		};
+		8EDE340C2E52B93100C53CBA /* BeWheel2Tests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = BeWheel2Tests;
+			sourceTree = "<group>";
+		};
+		8EDE34162E52B93100C53CBA /* BeWheel2UITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = BeWheel2UITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		8EDE33F92E52B92E00C53CBA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8EDE34502E53A8E700C53CBA /* FirebaseAnalytics in Frameworks */,
+				8EDE344E2E53A8E700C53CBA /* FirebaseAI in Frameworks */,
+				8EDE345A2E53A8E700C53CBA /* FirebaseMessaging in Frameworks */,
+				8EDE34522E53A8E700C53CBA /* FirebaseAnalyticsIdentitySupport in Frameworks */,
+				8EDE34562E53A8E700C53CBA /* FirebaseFirestore in Frameworks */,
+				8EDE345C2E53A8E700C53CBA /* FirebaseStorage in Frameworks */,
+				8EDE34542E53A8E700C53CBA /* FirebaseAuth in Frameworks */,
+				8EDE34582E53A8E700C53CBA /* FirebaseInAppMessaging-Beta in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8EDE34062E52B93100C53CBA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8EDE34102E52B93100C53CBA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		8EDE33F32E52B92E00C53CBA = {
+			isa = PBXGroup;
+			children = (
+				8EDE33FE2E52B92E00C53CBA /* BeWheel2 */,
+				8EDE340C2E52B93100C53CBA /* BeWheel2Tests */,
+				8EDE34162E52B93100C53CBA /* BeWheel2UITests */,
+				8EDE33FD2E52B92E00C53CBA /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		8EDE33FD2E52B92E00C53CBA /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				8EDE33FC2E52B92E00C53CBA /* BeWheel2.app */,
+				8EDE34092E52B93100C53CBA /* BeWheel2Tests.xctest */,
+				8EDE34132E52B93100C53CBA /* BeWheel2UITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		8EDE33FB2E52B92E00C53CBA /* BeWheel2 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8EDE341D2E52B93100C53CBA /* Build configuration list for PBXNativeTarget "BeWheel2" */;
+			buildPhases = (
+				8EDE33F82E52B92E00C53CBA /* Sources */,
+				8EDE33F92E52B92E00C53CBA /* Frameworks */,
+				8EDE33FA2E52B92E00C53CBA /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				8EDE33FE2E52B92E00C53CBA /* BeWheel2 */,
+			);
+			name = BeWheel2;
+			packageProductDependencies = (
+				8EDE344D2E53A8E700C53CBA /* FirebaseAI */,
+				8EDE344F2E53A8E700C53CBA /* FirebaseAnalytics */,
+				8EDE34512E53A8E700C53CBA /* FirebaseAnalyticsIdentitySupport */,
+				8EDE34532E53A8E700C53CBA /* FirebaseAuth */,
+				8EDE34552E53A8E700C53CBA /* FirebaseFirestore */,
+				8EDE34572E53A8E700C53CBA /* FirebaseInAppMessaging-Beta */,
+				8EDE34592E53A8E700C53CBA /* FirebaseMessaging */,
+				8EDE345B2E53A8E700C53CBA /* FirebaseStorage */,
+			);
+			productName = BeWheel2;
+			productReference = 8EDE33FC2E52B92E00C53CBA /* BeWheel2.app */;
+			productType = "com.apple.product-type.application";
+		};
+		8EDE34082E52B93100C53CBA /* BeWheel2Tests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8EDE34202E52B93100C53CBA /* Build configuration list for PBXNativeTarget "BeWheel2Tests" */;
+			buildPhases = (
+				8EDE34052E52B93100C53CBA /* Sources */,
+				8EDE34062E52B93100C53CBA /* Frameworks */,
+				8EDE34072E52B93100C53CBA /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				8EDE340B2E52B93100C53CBA /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				8EDE340C2E52B93100C53CBA /* BeWheel2Tests */,
+			);
+			name = BeWheel2Tests;
+			packageProductDependencies = (
+			);
+			productName = BeWheel2Tests;
+			productReference = 8EDE34092E52B93100C53CBA /* BeWheel2Tests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		8EDE34122E52B93100C53CBA /* BeWheel2UITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8EDE34232E52B93100C53CBA /* Build configuration list for PBXNativeTarget "BeWheel2UITests" */;
+			buildPhases = (
+				8EDE340F2E52B93100C53CBA /* Sources */,
+				8EDE34102E52B93100C53CBA /* Frameworks */,
+				8EDE34112E52B93100C53CBA /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				8EDE34152E52B93100C53CBA /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				8EDE34162E52B93100C53CBA /* BeWheel2UITests */,
+			);
+			name = BeWheel2UITests;
+			packageProductDependencies = (
+			);
+			productName = BeWheel2UITests;
+			productReference = 8EDE34132E52B93100C53CBA /* BeWheel2UITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		8EDE33F42E52B92E00C53CBA /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					8EDE33FB2E52B92E00C53CBA = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					8EDE34082E52B93100C53CBA = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 8EDE33FB2E52B92E00C53CBA;
+					};
+					8EDE34122E52B93100C53CBA = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 8EDE33FB2E52B92E00C53CBA;
+					};
+				};
+			};
+			buildConfigurationList = 8EDE33F72E52B92E00C53CBA /* Build configuration list for PBXProject "BeWheel2" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 8EDE33F32E52B92E00C53CBA;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				8EDE344C2E53A8E700C53CBA /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 8EDE33FD2E52B92E00C53CBA /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				8EDE33FB2E52B92E00C53CBA /* BeWheel2 */,
+				8EDE34082E52B93100C53CBA /* BeWheel2Tests */,
+				8EDE34122E52B93100C53CBA /* BeWheel2UITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		8EDE33FA2E52B92E00C53CBA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8EDE34072E52B93100C53CBA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8EDE34112E52B93100C53CBA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		8EDE33F82E52B92E00C53CBA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8EDE34052E52B93100C53CBA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8EDE340F2E52B93100C53CBA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		8EDE340B2E52B93100C53CBA /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 8EDE33FB2E52B92E00C53CBA /* BeWheel2 */;
+			targetProxy = 8EDE340A2E52B93100C53CBA /* PBXContainerItemProxy */;
+		};
+		8EDE34152E52B93100C53CBA /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 8EDE33FB2E52B92E00C53CBA /* BeWheel2 */;
+			targetProxy = 8EDE34142E52B93100C53CBA /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		8EDE341B2E52B93100C53CBA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 58F6CJC2XL;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		8EDE341C2E52B93100C53CBA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 58F6CJC2XL;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		8EDE341E2E52B93100C53CBA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 58F6CJC2XL;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Laura.BeWheel2;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		8EDE341F2E52B93100C53CBA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 58F6CJC2XL;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Laura.BeWheel2;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		8EDE34212E52B93100C53CBA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 58F6CJC2XL;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Laura.BeWheel2Tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BeWheel2.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/BeWheel2";
+			};
+			name = Debug;
+		};
+		8EDE34222E52B93100C53CBA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 58F6CJC2XL;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Laura.BeWheel2Tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BeWheel2.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/BeWheel2";
+			};
+			name = Release;
+		};
+		8EDE34242E52B93100C53CBA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 58F6CJC2XL;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Laura.BeWheel2UITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = BeWheel2;
+			};
+			name = Debug;
+		};
+		8EDE34252E52B93100C53CBA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 58F6CJC2XL;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Laura.BeWheel2UITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = BeWheel2;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		8EDE33F72E52B92E00C53CBA /* Build configuration list for PBXProject "BeWheel2" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8EDE341B2E52B93100C53CBA /* Debug */,
+				8EDE341C2E52B93100C53CBA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8EDE341D2E52B93100C53CBA /* Build configuration list for PBXNativeTarget "BeWheel2" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8EDE341E2E52B93100C53CBA /* Debug */,
+				8EDE341F2E52B93100C53CBA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8EDE34202E52B93100C53CBA /* Build configuration list for PBXNativeTarget "BeWheel2Tests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8EDE34212E52B93100C53CBA /* Debug */,
+				8EDE34222E52B93100C53CBA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8EDE34232E52B93100C53CBA /* Build configuration list for PBXNativeTarget "BeWheel2UITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8EDE34242E52B93100C53CBA /* Debug */,
+				8EDE34252E52B93100C53CBA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		8EDE344C2E53A8E700C53CBA /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.1.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		8EDE344D2E53A8E700C53CBA /* FirebaseAI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 8EDE344C2E53A8E700C53CBA /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAI;
+		};
+		8EDE344F2E53A8E700C53CBA /* FirebaseAnalytics */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 8EDE344C2E53A8E700C53CBA /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalytics;
+		};
+		8EDE34512E53A8E700C53CBA /* FirebaseAnalyticsIdentitySupport */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 8EDE344C2E53A8E700C53CBA /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalyticsIdentitySupport;
+		};
+		8EDE34532E53A8E700C53CBA /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 8EDE344C2E53A8E700C53CBA /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		8EDE34552E53A8E700C53CBA /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 8EDE344C2E53A8E700C53CBA /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+		8EDE34572E53A8E700C53CBA /* FirebaseInAppMessaging-Beta */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 8EDE344C2E53A8E700C53CBA /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = "FirebaseInAppMessaging-Beta";
+		};
+		8EDE34592E53A8E700C53CBA /* FirebaseMessaging */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 8EDE344C2E53A8E700C53CBA /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseMessaging;
+		};
+		8EDE345B2E53A8E700C53CBA /* FirebaseStorage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 8EDE344C2E53A8E700C53CBA /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseStorage;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 8EDE33F42E52B92E00C53CBA /* Project object */;
+}
